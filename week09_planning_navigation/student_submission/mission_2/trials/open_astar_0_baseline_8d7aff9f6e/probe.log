@@ -1,0 +1,19 @@
+[INFO] [1794094890.633318257] [lab8_experiment_probe]: Waiting for Nav2 planning and path-following actions
+[INFO] [1794094891.400858466] [lab8_experiment_probe]: Waiting for map-frame robot position and lidar
+[INFO] [1794094894.840505426] [lab8_experiment_probe]: Waiting for planner_server lifecycle activation
+[INFO] [1794094895.788051301] [lab8_experiment_probe]: Waiting for controller_server lifecycle activation
+[INFO] [1794094895.877811468] [lab8_experiment_probe]: Waiting for velocity_smoother lifecycle activation
+[INFO] [1794094896.385628718] [lab8_experiment_probe]: Waiting for collision_monitor lifecycle activation
+[INFO] [1794094896.390169176] [lab8_experiment_probe]: Nav2 ready. Preparing the requested path
+[INFO] [1794094896.418234385] [lab8_experiment_probe]: Following path: 0 simulated seconds, estimated goal distance 9.65 m
+[INFO] [1794094901.424687012] [lab8_experiment_probe]: Following path: 5 simulated seconds, estimated goal distance 8.64 m
+[INFO] [1794094906.430130875] [lab8_experiment_probe]: Following path: 10 simulated seconds, estimated goal distance 7.66 m
+[INFO] [1794094911.436938544] [lab8_experiment_probe]: Following path: 14 simulated seconds, estimated goal distance 6.83 m
+[INFO] [1794094916.449444672] [lab8_experiment_probe]: Following path: 19 simulated seconds, estimated goal distance 6.17 m
+[INFO] [1794094921.455775132] [lab8_experiment_probe]: Following path: 24 simulated seconds, estimated goal distance 5.79 m
+[INFO] [1794094926.462485051] [lab8_experiment_probe]: Following path: 29 simulated seconds, estimated goal distance 5.44 m
+[INFO] [1794094931.473709220] [lab8_experiment_probe]: Following path: 33 simulated seconds, estimated goal distance 4.08 m
+[INFO] [1794094936.481593667] [lab8_experiment_probe]: Following path: 38 simulated seconds, estimated goal distance 2.66 m
+[INFO] [1794094941.488574128] [lab8_experiment_probe]: Following path: 43 simulated seconds, estimated goal distance 1.21 m
+[INFO] [1794094945.319117379] [lab8_experiment_probe]: Finishing trial: succeeded
+{"status": "succeeded", "output": "/workspace/week09_planning_navigation/runtime/trials/open_astar_0_baseline_8d7aff9f6e/result.json"}

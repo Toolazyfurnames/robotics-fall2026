@@ -1,0 +1,28 @@
+[INFO] [1794095325.930729791] [lab8_experiment_probe]: Waiting for Nav2 planning and path-following actions
+[INFO] [1794095326.711982584] [lab8_experiment_probe]: Waiting for map-frame robot position and lidar
+[INFO] [1794095330.022202585] [lab8_experiment_probe]: Waiting for planner_server lifecycle activation
+[INFO] [1794095331.409901544] [lab8_experiment_probe]: Waiting for controller_server lifecycle activation
+[INFO] [1794095331.416855461] [lab8_experiment_probe]: Waiting for velocity_smoother lifecycle activation
+[INFO] [1794095331.925967711] [lab8_experiment_probe]: Waiting for collision_monitor lifecycle activation
+[INFO] [1794095332.016049628] [lab8_experiment_probe]: Nav2 ready. Preparing the requested path
+[INFO] [1794095332.046538544] [lab8_experiment_probe]: Following path: 0 simulated seconds, estimated goal distance awaiting first execution checkpoint
+[INFO] [1794095337.050979922] [lab8_experiment_probe]: Following path: 5 simulated seconds, estimated goal distance 8.62 m
+[INFO] [1794095342.056902383] [lab8_experiment_probe]: Following path: 9 simulated seconds, estimated goal distance 7.85 m
+[INFO] [1794095347.062396760] [lab8_experiment_probe]: Following path: 14 simulated seconds, estimated goal distance 7.05 m
+[INFO] [1794095352.066801221] [lab8_experiment_probe]: Following path: 19 simulated seconds, estimated goal distance 6.34 m
+[INFO] [1794095357.075119917] [lab8_experiment_probe]: Following path: 24 simulated seconds, estimated goal distance 5.89 m
+[INFO] [1794095362.081289669] [lab8_experiment_probe]: Following path: 29 simulated seconds, estimated goal distance 5.69 m
+[INFO] [1794095367.091731422] [lab8_experiment_probe]: Following path: 33 simulated seconds, estimated goal distance 4.60 m
+[INFO] [1794095372.103638299] [lab8_experiment_probe]: Following path: 38 simulated seconds, estimated goal distance 3.26 m
+[INFO] [1794095377.113776593] [lab8_experiment_probe]: Following path: 43 simulated seconds, estimated goal distance 2.74 m
+[INFO] [1794095382.119181221] [lab8_experiment_probe]: Following path: 47 simulated seconds, estimated goal distance 3.38 m
+[INFO] [1794095387.128519334] [lab8_experiment_probe]: Following path: 52 simulated seconds, estimated goal distance 4.34 m
+[INFO] [1794095392.145389419] [lab8_experiment_probe]: Following path: 57 simulated seconds, estimated goal distance 5.51 m
+[INFO] [1794095397.152650172] [lab8_experiment_probe]: Following path: 62 simulated seconds, estimated goal distance 6.03 m
+[INFO] [1794095402.159860174] [lab8_experiment_probe]: Following path: 66 simulated seconds, estimated goal distance 5.62 m
+[INFO] [1794095407.170062843] [lab8_experiment_probe]: Following path: 71 simulated seconds, estimated goal distance 5.34 m
+[INFO] [1794095412.175929887] [lab8_experiment_probe]: Following path: 76 simulated seconds, estimated goal distance 4.04 m
+[INFO] [1794095417.182104709] [lab8_experiment_probe]: Following path: 81 simulated seconds, estimated goal distance 2.61 m
+[INFO] [1794095422.189972128] [lab8_experiment_probe]: Following path: 85 simulated seconds, estimated goal distance 1.23 m
+[INFO] [1794095426.391605671] [lab8_experiment_probe]: Finishing trial: succeeded
+{"status": "succeeded", "output": "/workspace/week09_planning_navigation/runtime/trials/constrained_astar_0_baseline_989981dcde/result.json"}

@@ -1,0 +1,21 @@
+[INFO] [1794099201.380323843] [lab8_experiment_probe]: Waiting for Nav2 planning and path-following actions
+[INFO] [1794099202.149493843] [lab8_experiment_probe]: Waiting for map-frame robot position and lidar
+[INFO] [1794099205.520186553] [lab8_experiment_probe]: Waiting for planner_server lifecycle activation
+[INFO] [1794099206.502886845] [lab8_experiment_probe]: Waiting for controller_server lifecycle activation
+[INFO] [1794099206.511073803] [lab8_experiment_probe]: Waiting for velocity_smoother lifecycle activation
+[INFO] [1794099207.020109054] [lab8_experiment_probe]: Waiting for collision_monitor lifecycle activation
+[INFO] [1794099207.025366512] [lab8_experiment_probe]: Nav2 ready. Preparing the requested path
+[INFO] [1794099207.050471970] [lab8_experiment_probe]: Computing the human-aware potential-field path
+[INFO] [1794099207.096861845] [lab8_experiment_probe]: Following path: 0 simulated seconds, estimated goal distance awaiting first execution checkpoint
+[INFO] [1794099212.101926417] [lab8_experiment_probe]: Following path: 5 simulated seconds, estimated goal distance 8.64 m
+[INFO] [1794099217.121744753] [lab8_experiment_probe]: Following path: 10 simulated seconds, estimated goal distance 7.60 m
+[INFO] [1794099222.133589422] [lab8_experiment_probe]: Following path: 14 simulated seconds, estimated goal distance 6.81 m
+[INFO] [1794099227.261964966] [lab8_experiment_probe]: Following path: 18 simulated seconds, estimated goal distance 6.28 m
+[INFO] [1794099232.280891760] [lab8_experiment_probe]: Following path: 22 simulated seconds, estimated goal distance 5.89 m
+[INFO] [1794099237.290522554] [lab8_experiment_probe]: Following path: 27 simulated seconds, estimated goal distance 5.67 m
+[INFO] [1794099242.305075167] [lab8_experiment_probe]: Following path: 31 simulated seconds, estimated goal distance 4.64 m
+[INFO] [1794099247.311550711] [lab8_experiment_probe]: Following path: 36 simulated seconds, estimated goal distance 3.32 m
+[INFO] [1794099252.318510338] [lab8_experiment_probe]: Following path: 40 simulated seconds, estimated goal distance 2.26 m
+[INFO] [1794099257.325158549] [lab8_experiment_probe]: Following path: 44 simulated seconds, estimated goal distance 0.77 m
+[INFO] [1794099260.075677717] [lab8_experiment_probe]: Finishing trial: succeeded
+{"status": "succeeded", "output": "/workspace/week09_planning_navigation/runtime/trials/open_astar_0_social_2_aedcbd087c/result.json"}

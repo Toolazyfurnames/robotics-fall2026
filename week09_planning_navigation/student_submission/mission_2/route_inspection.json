@@ -1,0 +1,14 @@
+{
+  "run_id": "constrained_rrt_0_baseline_1541d462c0",
+  "map": "constrained",
+  "planner": "rrt",
+  "sample": 451,
+  "point": {
+    "t": 47.5,
+    "x": 1.2258328034075587,
+    "y": 1.261899242836598,
+    "speed_mps": 0.0
+  },
+  "tracking_error_m": 0.025129384228817775,
+  "feature": "Stopped or failed approach"
+}

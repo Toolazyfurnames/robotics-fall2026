@@ -1,0 +1,19 @@
+[INFO] [1794094949.134350298] [lab8_experiment_probe]: Waiting for Nav2 planning and path-following actions
+[INFO] [1794094949.905480840] [lab8_experiment_probe]: Waiting for map-frame robot position and lidar
+[INFO] [1794094953.046786175] [lab8_experiment_probe]: Waiting for planner_server lifecycle activation
+[INFO] [1794094954.090267175] [lab8_experiment_probe]: Waiting for controller_server lifecycle activation
+[INFO] [1794094954.101432050] [lab8_experiment_probe]: Waiting for velocity_smoother lifecycle activation
+[INFO] [1794094954.614568175] [lab8_experiment_probe]: Waiting for collision_monitor lifecycle activation
+[INFO] [1794094954.621497925] [lab8_experiment_probe]: Nav2 ready. Preparing the requested path
+[INFO] [1794094954.654054759] [lab8_experiment_probe]: Following path: 0 simulated seconds, estimated goal distance awaiting first execution checkpoint
+[INFO] [1794094959.658933094] [lab8_experiment_probe]: Following path: 5 simulated seconds, estimated goal distance 8.47 m
+[INFO] [1794094964.662975889] [lab8_experiment_probe]: Following path: 10 simulated seconds, estimated goal distance 7.05 m
+[INFO] [1794094969.672066502] [lab8_experiment_probe]: Following path: 14 simulated seconds, estimated goal distance 6.01 m
+[INFO] [1794094974.684242671] [lab8_experiment_probe]: Following path: 19 simulated seconds, estimated goal distance 5.88 m
+[INFO] [1794094979.688972006] [lab8_experiment_probe]: Following path: 24 simulated seconds, estimated goal distance 4.68 m
+[INFO] [1794094984.695492842] [lab8_experiment_probe]: Following path: 29 simulated seconds, estimated goal distance 3.99 m
+[INFO] [1794094989.703764803] [lab8_experiment_probe]: Following path: 33 simulated seconds, estimated goal distance 3.80 m
+[INFO] [1794094994.708673347] [lab8_experiment_probe]: Following path: 38 simulated seconds, estimated goal distance 2.87 m
+[INFO] [1794094999.718209752] [lab8_experiment_probe]: Following path: 43 simulated seconds, estimated goal distance 1.43 m
+[INFO] [1794095004.449096962] [lab8_experiment_probe]: Finishing trial: succeeded
+{"status": "succeeded", "output": "/workspace/week09_planning_navigation/runtime/trials/open_rrt_0_baseline_c17ce1c831/result.json"}
