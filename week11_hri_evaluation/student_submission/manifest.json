@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lab_id": "week11_hri_evaluation",
+  "student": {
+    "name": "Nahil Rashid",
+    "email": "nahil.rashid41@login.cuny.edu"
+  },
+  "completed_missions": [
+    "mission_1",
+    "mission_2",
+    "mission_3"
+  ],
+  "files": [
+    ".gitkeep",
+    "autosave/responses.json",
+    "final_reflection.md",
+    "mission_1/Screenshot 2026-11-19 at 9.40.06\u202fPM.png",
+    "mission_1/checked_evidence.json",
+    "mission_1/dry_run_01.json",
+    "mission_1/dry_run_02.json",
+    "mission_1/prototype_evidence.json",
+    "mission_1/responses.json",
+    "mission_2/baseline_checked.json",
+    "mission_2/baseline_trials.json",
+    "mission_2/checked_evidence.json",
+    "mission_2/responses.json",
+    "mission_3/Screenshot 2026-11-20 at 9.04.00\u202fPM.png",
+    "mission_3/checked_evidence.json",
+    "mission_3/comparison_checked.json",
+    "mission_3/redesign.yaml",
+    "mission_3/responses.json"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "trial_id": "dry_run_01",
+  "design_version": "baseline",
+  "events": [
+    {
+      "t_s": 4.804,
+      "kind": "state",
+      "value": "ERROR"
+    },
+    {
+      "t_s": 4.805,
+      "kind": "display",
+      "value": "Timed out safely. No action was taken. Send a new request to continue."
+    },
+    {
+      "t_s": 5.474,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 5.475,
+      "kind": "state",
+      "value": "CONFIRMING"
+    },
+    {
+      "t_s": 5.475,
+      "kind": "display",
+      "value": "I heard: bring the blue cup. Reply yes to confirm or correct: followed by a new request."
+    },
+    {
+      "t_s": 13.961,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 13.966,
+      "kind": "state",
+      "value": "ACTING"
+    },
+    {
+      "t_s": 13.966,
+      "kind": "display",
+      "value": "Confirmed. Starting the bounded task. Stop remains available."
+    },
+    {
+      "t_s": 16.005,
+      "kind": "state",
+      "value": "COMPLETE"
+    },
+    {
+      "t_s": 16.006,
+      "kind": "display",
+      "value": "Task simulation complete. What would you like to do next?"
+    },
+    {
+      "t_s": 131.602,
+      "kind": "state",
+      "value": "ERROR"
+    },
+    {
+      "t_s": 131.603,
+      "kind": "display",
+      "value": "Emergency stop received. Motion and task execution are stopped."
+    }
+  ]
+}

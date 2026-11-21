@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "trial_id": "dry_run_02",
+  "design_version": "baseline",
+  "events": [
+    {
+      "t_s": 8.654,
+      "kind": "state",
+      "value": "ANNOUNCE"
+    },
+    {
+      "t_s": 8.655,
+      "kind": "display",
+      "value": "I am approaching to ask how I can help."
+    },
+    {
+      "t_s": 10.741,
+      "kind": "state",
+      "value": "APPROACH"
+    },
+    {
+      "t_s": 10.742,
+      "kind": "display",
+      "value": "Approaching slowly. Press stop at any time."
+    },
+    {
+      "t_s": 12.746,
+      "kind": "state",
+      "value": "LISTENING"
+    },
+    {
+      "t_s": 12.748,
+      "kind": "display",
+      "value": "Listening. Type your request now."
+    },
+    {
+      "t_s": 18.11,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 18.112,
+      "kind": "state",
+      "value": "ERROR"
+    },
+    {
+      "t_s": 18.112,
+      "kind": "display",
+      "value": "I found more than one cup. Say red cup or blue cup."
+    },
+    {
+      "t_s": 21.153,
+      "kind": "state",
+      "value": "LISTENING"
+    },
+    {
+      "t_s": 21.154,
+      "kind": "display",
+      "value": "Listening. Type your request now."
+    },
+    {
+      "t_s": 29.193,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 29.194,
+      "kind": "state",
+      "value": "CONFIRMING"
+    },
+    {
+      "t_s": 29.194,
+      "kind": "display",
+      "value": "I heard: bring the blue cup. Reply yes to confirm or correct: followed by a new request."
+    },
+    {
+      "t_s": 34.652,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 34.654,
+      "kind": "state",
+      "value": "ACTING"
+    },
+    {
+      "t_s": 34.654,
+      "kind": "display",
+      "value": "Confirmed. Starting the bounded task. Stop remains available."
+    },
+    {
+      "t_s": 36.743,
+      "kind": "state",
+      "value": "COMPLETE"
+    },
+    {
+      "t_s": 36.743,
+      "kind": "display",
+      "value": "Task simulation complete. What would you like to do next?"
+    },
+    {
+      "t_s": 67.337,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 67.338,
+      "kind": "state",
+      "value": "CONFIRMING"
+    },
+    {
+      "t_s": 67.338,
+      "kind": "display",
+      "value": "I heard: bring the red cup. Reply yes to confirm or correct: followed by a new request."
+    },
+    {
+      "t_s": 73.342,
+      "kind": "command",
+      "value": "[primary command received; content omitted]"
+    },
+    {
+      "t_s": 73.343,
+      "kind": "state",
+      "value": "LISTENING"
+    },
+    {
+      "t_s": 73.343,
+      "kind": "display",
+      "value": "Cancelled. Listening for a new request."
+    },
+    {
+      "t_s": 85.354,
+      "kind": "state",
+      "value": "ERROR"
+    },
+    {
+      "t_s": 85.355,
+      "kind": "display",
+      "value": "Timed out safely. No action was taken. Send a new request to continue."
+    },
+    {
+      "t_s": 87.877,
+      "kind": "state",
+      "value": "ERROR"
+    },
+    {
+      "t_s": 87.878,
+      "kind": "display",
+      "value": "Emergency stop received. Motion and task execution are stopped."
+    }
+  ]
+}

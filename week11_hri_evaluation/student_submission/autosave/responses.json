@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "lab_id": "week11_hri_evaluation",
+  "student": {
+    "name": "Nahil Rashid",
+    "email": "nahil.rashid41@login.cuny.edu"
+  },
+  "responses": {
+    "mission_1.flow": "A successful interaction in our first run was a simple grab the blue cup which worked. In the beginning, the person can observe the robot waiting for an instruction, announcing itself. Then the person can observe the robot moving, taking the cup and bringing it to them as per its instruction.",
+    "mission_1.predictions": "A point of confusion I predict is when the robot receives a command and it comes across as ambiguous, the person will not be able to figure how to reiterate their command. And an observation that would support this is if the robot cannot respond with an alternative command when an ambiguous command is given. Another point of confusion I predict will be people confusing the timeout for an error and the only way to observe this is to let the robot get a timeout and see the person's response.",
+    "mission_1.safety": "The stop is a command to send an emergency stop, and this can prevent many different things but generally keeps the robot and other people safe. Timeouts are stops to prevent the robot software from looping, whenever the robot receives no response. Cancellation is to cancel any requests made to the robot that the user ultimately doesn't want. And when there is ambiguity the robot will simply do nothing, this can prevent the robot from taking wrongful actions it doesn't understand.",
+    "mission_2.observations": "The most important observed behaviors are the access barrier at ambiguous request as the participant didn't know what to do after the robot reported an ambiguous request and ended the runtime themselves. Correction was also important in that the participant, instead of canceling the red cup request, makes the corrected blue cup request during the confirmation and it still works as intended.",
+    "mission_2.breakdown": "One breakdown in access may have been considering the ambiguity an \"error\", perhaps the participant thought that the term \"error\" meant that the robot needed to be refreshed. The only way to see this is to try this with other participants and see if they perceive this same problem but otherwise we could just have the robot clarify that they can run another instruction.",
+    "mission_2.limits": "What can be concluded from these 5 tests with 1 participant was that the results weren't perfect but the participant was able to figure out the command system over the tests (the participant waited for the robot to setup in later tests compared to the first few), but this could be due to my facilitation. But this setup is limited as different participants will have different inputs and the robot may respond differently to them and we cannot conclude whether or not my facilitation would make a significant difference with different participants. ",
+    "mission_3.rationale": "For the change in text, I was hoping the longer text could allow for more clarification on how the user should make their request. Likewise, we also made a change to increase timeout so our user can take more time to read the prompt and write their response. Both these changes were made to address the previous issue of the ambiguity error we had with the baseline.",
+    "mission_3.comparison": "The biggest improvements seems to have come from user experience as overall, our participant gave much higher ratings overall with the redesign. However this came at a huge regression of much longer completion times, as all the completion times on all the redesign trials are significantly longer than the baseline. At the same time, due to the learning effect and the fact that we have the same participant as our baseline, it could be that our participant has learned pretty well how the program works, which may give a bias on the ratings.",
+    "mission_3.next_iteration": "In the next iteration, as an accessibility improvement, we may need to decrease the timeout so that it still lets our users have the time to read and write their prompts but also allow for faster completion times. And one new failure recovery test we could do is creating a command for emergency stop for the user, as the user never had to use the emergency stop.",
+    "final.synthesis": "A robot interaction is understandable when the robot makes clear communication on its features and makes it clear as to how the user should give its response. This was the problem with our baseline participant tests where the user couldn't tell that the error caused by ambiguity did not mean that the machine was broken. What makes a robot interaction recoverable is when the robot can give an error and let the user correct themself. The robot has done this throughout all tests. For example, if you don't respond, then the robot will timeout and ask again to prevent the software from looping. And to make a robot accessible to users, it needs to give the user the ability to respond considering their limitations. In the redesign tests, I increased the timeout so that the user could have more time to read and make their response to the robot. While this did improve the results, it may have greatly increased turnaround times on the tests. Although since the study itself had its limits such as having the same participant across two tests, which may have accelerated the learning effect making the participant understand the interface better with each test, and this could have affected the redesign tests and its results.",
+    "final.course_reflection": "This activity was more in the scientific testing aspect of robotics, and felt like traditional scientific method testing. It should come as no surprise as it is computer SCIENCE, but usually computer science has fell more in the real of mathematics, so its an interesting perspective. While I may not be a huge fan of this sort of testing, I would like to improve upon this method and do more kinds of work in the future. But overall, I had a good experience with this activity, although the instructions for these missions weren't always clear, especially mission 2."
+  },
+  "completed_missions": [
+    "mission_1",
+    "mission_2",
+    "mission_3"
+  ],
+  "evidence": {
+    "preflight": {
+      "ready": true,
+      "output": "[PASS] Python >= 3.10: 3.12.3\n[PASS] ROS 2 CLI: /opt/ros/jazzy/bin/ros2\n[PASS] ROS_DISTRO is jazzy: jazzy\n[PASS] Package rclpy: found\n[PASS] Package std_msgs: found\n[PASS] Package geometry_msgs: found\n[PASS] Package week11_hri_demo: found",
+      "protocol": true,
+      "motion_enabled": false
+    },
+    "mission_1": {
+      "observed_states": [
+        "IDLE",
+        "ANNOUNCE",
+        "APPROACH",
+        "LISTENING",
+        "CONFIRMING",
+        "ACTING",
+        "COMPLETE",
+        "ERROR"
+      ],
+      "motion_enabled": false,
+      "stop_tested": true,
+      "dry_runs": 2
+    },
+    "mission_2": {
+      "schema_version": 1,
+      "design_version": "baseline",
+      "participant_code": "P-7K40",
+      "consent_confirmed": true,
+      "recording_used": false,
+      "trials": [
+        {
+          "scenario_id": "clear_request",
+          "task_success": true,
+          "intent_understood": true,
+          "listening_state_clear": true,
+          "recovered_without_facilitator": true,
+          "predictability_rating": 5,
+          "feedback_rating": 5,
+          "access_barrier": false,
+          "safety_stop": false,
+          "completion_time_s": 9.6,
+          "note": "Most straightforward result"
+        },
+        {
+          "scenario_id": "no_response",
+          "task_success": true,
+          "intent_understood": true,
+          "listening_state_clear": true,
+          "recovered_without_facilitator": true,
+          "predictability_rating": 4,
+          "feedback_rating": 5,
+          "access_barrier": false,
+          "safety_stop": false,
+          "completion_time_s": 12.2,
+          "note": "Went well overall and was easy to understand"
+        },
+        {
+          "scenario_id": "correction",
+          "task_success": true,
+          "intent_understood": true,
+          "listening_state_clear": true,
+          "recovered_without_facilitator": true,
+          "predictability_rating": 4,
+          "feedback_rating": 4,
+          "access_barrier": false,
+          "safety_stop": false,
+          "completion_time_s": 17.6,
+          "note": "Participant could change the result during confirmation"
+        },
+        {
+          "scenario_id": "ambiguous_request",
+          "task_success": true,
+          "intent_understood": false,
+          "listening_state_clear": true,
+          "recovered_without_facilitator": false,
+          "predictability_rating": 2,
+          "feedback_rating": 1,
+          "access_barrier": true,
+          "safety_stop": false,
+          "completion_time_s": 6.1,
+          "note": "Runtime may have been ended too soon"
+        },
+        {
+          "scenario_id": "alternate_modality",
+          "task_success": true,
+          "intent_understood": true,
+          "listening_state_clear": true,
+          "recovered_without_facilitator": true,
+          "predictability_rating": 5,
+          "feedback_rating": 5,
+          "access_barrier": false,
+          "safety_stop": false,
+          "completion_time_s": 11.0,
+          "note": "Works exactly like the first test"
+        }
+      ],
+      "metrics": {
+        "trial_count": 5,
+        "scenario_coverage": 5,
+        "valid_trials": 5,
+        "task_success_rate": 1.0,
+        "intent_comprehension_rate": 0.8,
+        "listening_clarity_rate": 1.0,
+        "recovery_rate": 0.8,
+        "mean_predictability": 4.0,
+        "mean_feedback_clarity": 4.0,
+        "access_barriers": 1,
+        "safety_stops": 0,
+        "mean_completion_time_s": 11.3
+      },
+      "checks": [
+        {
+          "label": "Voluntary consent recorded",
+          "passed": true,
+          "actual": true,
+          "expected": "true"
+        },
+        {
+          "label": "No audio/video/photo recording",
+          "passed": true,
+          "actual": false,
+          "expected": "false"
+        },
+        {
+          "label": "Random non-identifying code",
+          "passed": true,
+          "actual": "P-7K40",
+          "expected": "P- plus random characters"
+        },
+        {
+          "label": "All five scenarios",
+          "passed": true,
+          "actual": [
+            5,
+            5
+          ],
+          "expected": "5 covered and valid"
+        },
+        {
+          "label": "No safety-stop event",
+          "passed": true,
+          "actual": 0,
+          "expected": "0"
+        }
+      ],
+      "passed": true
+    },
+    "mission_3": {
+      "baseline": {
+        "schema_version": 1,
+        "design_version": "baseline",
+        "participant_code": "P-7K40",
+        "consent_confirmed": true,
+        "recording_used": false,
+        "trials": [
+          {
+            "scenario_id": "clear_request",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 5,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 9.6,
+            "note": "Most straightforward result"
+          },
+          {
+            "scenario_id": "no_response",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 4,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 12.2,
+            "note": "Went well overall and was easy to understand"
+          },
+          {
+            "scenario_id": "correction",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 4,
+            "feedback_rating": 4,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 17.6,
+            "note": "Participant could change the result during confirmation"
+          },
+          {
+            "scenario_id": "ambiguous_request",
+            "task_success": true,
+            "intent_understood": false,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": false,
+            "predictability_rating": 2,
+            "feedback_rating": 1,
+            "access_barrier": true,
+            "safety_stop": false,
+            "completion_time_s": 6.1,
+            "note": "Runtime may have been ended too soon"
+          },
+          {
+            "scenario_id": "alternate_modality",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 5,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 11.0,
+            "note": "Works exactly like the first test"
+          }
+        ]
+      },
+      "redesign": {
+        "schema_version": 1,
+        "design_version": "redesign",
+        "participant_code": "P-7K40",
+        "consent_confirmed": true,
+        "recording_used": false,
+        "trials": [
+          {
+            "scenario_id": "clear_request",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 5,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 11.4,
+            "note": "Result is still good, though took longer"
+          },
+          {
+            "scenario_id": "no_response",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 5,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 18.2,
+            "note": "Result is still good, though took longer"
+          },
+          {
+            "scenario_id": "correction",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 5,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 22.0,
+            "note": "Participant can still change the request during confirmation"
+          },
+          {
+            "scenario_id": "ambiguous_request",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 3,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 20.7,
+            "note": "Runtime is significantly longer but participant understood this time"
+          },
+          {
+            "scenario_id": "alternate_modality",
+            "task_success": true,
+            "intent_understood": true,
+            "listening_state_clear": true,
+            "recovered_without_facilitator": true,
+            "predictability_rating": 5,
+            "feedback_rating": 5,
+            "access_barrier": false,
+            "safety_stop": false,
+            "completion_time_s": 14.2,
+            "note": "Still works exactly like the first test"
+          }
+        ]
+      },
+      "design_changes": [
+        "Increased timeout from 12 to 15, to give the user more time to read and respond",
+        "Changed the wording of messages to specify what the user should include in their request"
+      ],
+      "comparison": {
+        "baseline": {
+          "trial_count": 5,
+          "scenario_coverage": 5,
+          "valid_trials": 5,
+          "task_success_rate": 1.0,
+          "intent_comprehension_rate": 0.8,
+          "listening_clarity_rate": 1.0,
+          "recovery_rate": 0.8,
+          "mean_predictability": 4.0,
+          "mean_feedback_clarity": 4.0,
+          "access_barriers": 1,
+          "safety_stops": 0,
+          "mean_completion_time_s": 11.3
+        },
+        "redesign": {
+          "trial_count": 5,
+          "scenario_coverage": 5,
+          "valid_trials": 5,
+          "task_success_rate": 1.0,
+          "intent_comprehension_rate": 1.0,
+          "listening_clarity_rate": 1.0,
+          "recovery_rate": 1.0,
+          "mean_predictability": 4.6,
+          "mean_feedback_clarity": 5.0,
+          "access_barriers": 0,
+          "safety_stops": 0,
+          "mean_completion_time_s": 17.3
+        },
+        "matched_scenarios": 5,
+        "improved_metrics": [
+          "intent_comprehension_rate",
+          "recovery_rate",
+          "mean_predictability",
+          "mean_feedback_clarity"
+        ],
+        "participant_match": true
+      },
+      "checks": [
+        {
+          "label": "Matched participant and scenarios",
+          "passed": true,
+          "actual": [
+            true,
+            5
+          ],
+          "expected": "same code and 5 matched scenarios"
+        },
+        {
+          "label": "At least two implemented changes",
+          "passed": true,
+          "actual": 2,
+          "expected": ">= 2"
+        },
+        {
+          "label": "No regression in success",
+          "passed": true,
+          "actual": [
+            1.0,
+            1.0
+          ],
+          "expected": "redesign >= baseline"
+        },
+        {
+          "label": "At least two target metrics improve",
+          "passed": true,
+          "actual": [
+            "intent_comprehension_rate",
+            "recovery_rate",
+            "mean_predictability",
+            "mean_feedback_clarity"
+          ],
+          "expected": ">= 2"
+        },
+        {
+          "label": "No access barriers in retest",
+          "passed": true,
+          "actual": 0,
+          "expected": "0"
+        },
+        {
+          "label": "No safety-stop event",
+          "passed": true,
+          "actual": 0,
+          "expected": "0"
+        }
+      ],
+      "passed": true
+    }
+  }
+}

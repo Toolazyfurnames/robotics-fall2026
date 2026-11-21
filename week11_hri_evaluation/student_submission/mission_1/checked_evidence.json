@@ -1,0 +1,15 @@
+{
+  "observed_states": [
+    "IDLE",
+    "ANNOUNCE",
+    "APPROACH",
+    "LISTENING",
+    "CONFIRMING",
+    "ACTING",
+    "COMPLETE",
+    "ERROR"
+  ],
+  "motion_enabled": false,
+  "stop_tested": true,
+  "dry_runs": 2
+}

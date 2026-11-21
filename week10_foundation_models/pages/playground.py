@@ -13,7 +13,7 @@ def render(st):
         result = run_verification_suite({"confidence_threshold": st.slider("Threshold", .3, .9, .65, .05), "validate_grounding": st.checkbox("Grounding check", True), "check_prerequisites": st.checkbox("Prerequisite check", True), "block_unsafe_actions": st.checkbox("Allowlist", True), "confirm_consequential": st.checkbox("Human confirmation", True), "fallback": "stop and request clarification"})
     st.dataframe(result.traces, hide_index=True, width="stretch"); st.json(result.metrics)
     if result.artifacts:
-        chosen = st.selectbox("Inspect scene", list(result.artifacts)); st.image(result.artifacts[chosen], width="stretch")
+        chosen = st.selectbox("Inspect scene", list(result.artifacts)); st.image(result.artifacts[chosen].decode("utf-8"), width="stretch")
     st.caption("Sandbox runs are exploratory. Save a checked run inside each mission for submission.")
     if st.button("Start Mission 1"): set_stage(st, "lab")
 

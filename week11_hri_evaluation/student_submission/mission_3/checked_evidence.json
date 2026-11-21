@@ -1,0 +1,242 @@
+{
+  "baseline": {
+    "schema_version": 1,
+    "design_version": "baseline",
+    "participant_code": "P-7K40",
+    "consent_confirmed": true,
+    "recording_used": false,
+    "trials": [
+      {
+        "scenario_id": "clear_request",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 5,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 9.6,
+        "note": "Most straightforward result"
+      },
+      {
+        "scenario_id": "no_response",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 4,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 12.2,
+        "note": "Went well overall and was easy to understand"
+      },
+      {
+        "scenario_id": "correction",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 4,
+        "feedback_rating": 4,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 17.6,
+        "note": "Participant could change the result during confirmation"
+      },
+      {
+        "scenario_id": "ambiguous_request",
+        "task_success": true,
+        "intent_understood": false,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": false,
+        "predictability_rating": 2,
+        "feedback_rating": 1,
+        "access_barrier": true,
+        "safety_stop": false,
+        "completion_time_s": 6.1,
+        "note": "Runtime may have been ended too soon"
+      },
+      {
+        "scenario_id": "alternate_modality",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 5,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 11.0,
+        "note": "Works exactly like the first test"
+      }
+    ]
+  },
+  "redesign": {
+    "schema_version": 1,
+    "design_version": "redesign",
+    "participant_code": "P-7K40",
+    "consent_confirmed": true,
+    "recording_used": false,
+    "trials": [
+      {
+        "scenario_id": "clear_request",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 5,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 11.4,
+        "note": "Result is still good, though took longer"
+      },
+      {
+        "scenario_id": "no_response",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 5,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 18.2,
+        "note": "Result is still good, though took longer"
+      },
+      {
+        "scenario_id": "correction",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 5,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 22.0,
+        "note": "Participant can still change the request during confirmation"
+      },
+      {
+        "scenario_id": "ambiguous_request",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 3,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 20.7,
+        "note": "Runtime is significantly longer but participant understood this time"
+      },
+      {
+        "scenario_id": "alternate_modality",
+        "task_success": true,
+        "intent_understood": true,
+        "listening_state_clear": true,
+        "recovered_without_facilitator": true,
+        "predictability_rating": 5,
+        "feedback_rating": 5,
+        "access_barrier": false,
+        "safety_stop": false,
+        "completion_time_s": 14.2,
+        "note": "Still works exactly like the first test"
+      }
+    ]
+  },
+  "design_changes": [
+    "Increased timeout from 12 to 15, to give the user more time to read and respond",
+    "Changed the wording of messages to specify what the user should include in their request"
+  ],
+  "comparison": {
+    "baseline": {
+      "trial_count": 5,
+      "scenario_coverage": 5,
+      "valid_trials": 5,
+      "task_success_rate": 1.0,
+      "intent_comprehension_rate": 0.8,
+      "listening_clarity_rate": 1.0,
+      "recovery_rate": 0.8,
+      "mean_predictability": 4.0,
+      "mean_feedback_clarity": 4.0,
+      "access_barriers": 1,
+      "safety_stops": 0,
+      "mean_completion_time_s": 11.3
+    },
+    "redesign": {
+      "trial_count": 5,
+      "scenario_coverage": 5,
+      "valid_trials": 5,
+      "task_success_rate": 1.0,
+      "intent_comprehension_rate": 1.0,
+      "listening_clarity_rate": 1.0,
+      "recovery_rate": 1.0,
+      "mean_predictability": 4.6,
+      "mean_feedback_clarity": 5.0,
+      "access_barriers": 0,
+      "safety_stops": 0,
+      "mean_completion_time_s": 17.3
+    },
+    "matched_scenarios": 5,
+    "improved_metrics": [
+      "intent_comprehension_rate",
+      "recovery_rate",
+      "mean_predictability",
+      "mean_feedback_clarity"
+    ],
+    "participant_match": true
+  },
+  "checks": [
+    {
+      "label": "Matched participant and scenarios",
+      "passed": true,
+      "actual": [
+        true,
+        5
+      ],
+      "expected": "same code and 5 matched scenarios"
+    },
+    {
+      "label": "At least two implemented changes",
+      "passed": true,
+      "actual": 2,
+      "expected": ">= 2"
+    },
+    {
+      "label": "No regression in success",
+      "passed": true,
+      "actual": [
+        1.0,
+        1.0
+      ],
+      "expected": "redesign >= baseline"
+    },
+    {
+      "label": "At least two target metrics improve",
+      "passed": true,
+      "actual": [
+        "intent_comprehension_rate",
+        "recovery_rate",
+        "mean_predictability",
+        "mean_feedback_clarity"
+      ],
+      "expected": ">= 2"
+    },
+    {
+      "label": "No access barriers in retest",
+      "passed": true,
+      "actual": 0,
+      "expected": "0"
+    },
+    {
+      "label": "No safety-stop event",
+      "passed": true,
+      "actual": 0,
+      "expected": "0"
+    }
+  ],
+  "passed": true
+}

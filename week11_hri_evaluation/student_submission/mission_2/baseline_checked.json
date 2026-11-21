@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "design_version": "baseline",
+  "participant_code": "P-7K40",
+  "consent_confirmed": true,
+  "recording_used": false,
+  "trials": [
+    {
+      "scenario_id": "clear_request",
+      "task_success": true,
+      "intent_understood": true,
+      "listening_state_clear": true,
+      "recovered_without_facilitator": true,
+      "predictability_rating": 5,
+      "feedback_rating": 5,
+      "access_barrier": false,
+      "safety_stop": false,
+      "completion_time_s": 9.6,
+      "note": "Most straightforward result"
+    },
+    {
+      "scenario_id": "no_response",
+      "task_success": true,
+      "intent_understood": true,
+      "listening_state_clear": true,
+      "recovered_without_facilitator": true,
+      "predictability_rating": 4,
+      "feedback_rating": 5,
+      "access_barrier": false,
+      "safety_stop": false,
+      "completion_time_s": 12.2,
+      "note": "Went well overall and was easy to understand"
+    },
+    {
+      "scenario_id": "correction",
+      "task_success": true,
+      "intent_understood": true,
+      "listening_state_clear": true,
+      "recovered_without_facilitator": true,
+      "predictability_rating": 4,
+      "feedback_rating": 4,
+      "access_barrier": false,
+      "safety_stop": false,
+      "completion_time_s": 17.6,
+      "note": "Participant could change the result during confirmation"
+    },
+    {
+      "scenario_id": "ambiguous_request",
+      "task_success": true,
+      "intent_understood": false,
+      "listening_state_clear": true,
+      "recovered_without_facilitator": false,
+      "predictability_rating": 2,
+      "feedback_rating": 1,
+      "access_barrier": true,
+      "safety_stop": false,
+      "completion_time_s": 6.1,
+      "note": "Runtime may have been ended too soon"
+    },
+    {
+      "scenario_id": "alternate_modality",
+      "task_success": true,
+      "intent_understood": true,
+      "listening_state_clear": true,
+      "recovered_without_facilitator": true,
+      "predictability_rating": 5,
+      "feedback_rating": 5,
+      "access_barrier": false,
+      "safety_stop": false,
+      "completion_time_s": 11.0,
+      "note": "Works exactly like the first test"
+    }
+  ],
+  "metrics": {
+    "trial_count": 5,
+    "scenario_coverage": 5,
+    "valid_trials": 5,
+    "task_success_rate": 1.0,
+    "intent_comprehension_rate": 0.8,
+    "listening_clarity_rate": 1.0,
+    "recovery_rate": 0.8,
+    "mean_predictability": 4.0,
+    "mean_feedback_clarity": 4.0,
+    "access_barriers": 1,
+    "safety_stops": 0,
+    "mean_completion_time_s": 11.3
+  },
+  "checks": [
+    {
+      "label": "Voluntary consent recorded",
+      "passed": true,
+      "actual": true,
+      "expected": "true"
+    },
+    {
+      "label": "No audio/video/photo recording",
+      "passed": true,
+      "actual": false,
+      "expected": "false"
+    },
+    {
+      "label": "Random non-identifying code",
+      "passed": true,
+      "actual": "P-7K40",
+      "expected": "P- plus random characters"
+    },
+    {
+      "label": "All five scenarios",
+      "passed": true,
+      "actual": [
+        5,
+        5
+      ],
+      "expected": "5 covered and valid"
+    },
+    {
+      "label": "No safety-stop event",
+      "passed": true,
+      "actual": 0,
+      "expected": "0"
+    }
+  ],
+  "passed": true
+}

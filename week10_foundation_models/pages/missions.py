@@ -19,7 +19,7 @@ def render(st):
     if result is None: st.info("Choose settings and run the evaluation."); return
     st.subheader("Original model outputs and decisions"); st.dataframe(result.traces, hide_index=True, width="stretch"); st.subheader("Measured results"); st.json(result.metrics)
     if result.artifacts:
-        st.subheader("Controlled visual scenes"); selected = st.selectbox("Scene", sorted(result.artifacts), key=f"scene.{mission_id}"); st.image(result.artifacts[selected], width="stretch")
+        st.subheader("Controlled visual scenes"); selected = st.selectbox("Scene", sorted(result.artifacts), key=f"scene.{mission_id}"); st.image(result.artifacts[selected].decode("utf-8"), width="stretch")
     check = mission.evaluate(result)
     st.dataframe([{"Requirement": r.label, "Actual": r.actual, "Expected": r.expected, "Passed": "Yes" if r.passed else "No"} for r in check.requirements], hide_index=True, width="stretch")
     explanations = {}
