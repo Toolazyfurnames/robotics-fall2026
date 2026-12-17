@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "mission": "mission_1",
+  "timestamp": "2026-12-17T00:11:09",
+  "student": {
+    "name": "",
+    "student_id": "",
+    "section": ""
+  },
+  "algorithm": "Q-learning",
+  "observations": [
+    "cart_position",
+    "cart_velocity",
+    "pole_angle",
+    "pole_angular_velocity"
+  ],
+  "actions": [
+    -10.0,
+    10.0
+  ],
+  "reward_function": "2 x alive each step + 3 x pole angle + -5 x fell",
+  "settings": {
+    "episodes": 120,
+    "max_steps": 300,
+    "learning_rate": 0.2,
+    "gamma": 0.99,
+    "epsilon": 0.8,
+    "epsilon_min": 0.05,
+    "seed": 7,
+    "q_bins_per_feature": 8,
+    "pole_length": 0.5,
+    "ethical_exploration": false,
+    "animal_position": 0.0,
+    "animal_radius": 0.18
+  },
+  "metrics": {
+    "steps": 115,
+    "mean_abs_cart_fraction": 0.1284
+  },
+  "explanations": {
+    "reward": "I initially chose to only reward the model if it stayed alive and kept its angle, and while this did lead to fair results, the results greatly improved, doubled even, when I implemented a punishment of 5 points for every time it fell, which may have incentivized the model to maintain its angle for longer.",
+    "observation": "I chose these observations because I thought it was the bare minimum the agent needed, and I didn't see the need for angle helpers, I thought that was something the agent would figure out overtime.",
+    "action": "Frankly,  I didn't see the need for angle helpers or force bubbles. And when I tested the force bubbles they only led to worse and worse results so I didn't use any except for no force. Perhaps I needed to tweak it a little more but overall, I never got any good results from them.",
+    "policy_map": "The preferred push value tells us that the agent learned that pushing left keeps the pendulum up, however this also explains why every result shows the cart pushing left. The preferred state values also showed that the model may be giving up at certain points."
+  },
+  "activity_gifs": []
+}
